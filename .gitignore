@@ -39,3 +39,13 @@ Thumbs.db
 
 # Model cache
 .cache/
+
+data/vector_db/
+
+.venv/
+venv/
+.env
+__pycache__/
+data/vector_db/
+/data/vector_db/*
+!/data/vector_db/.gitkeep
