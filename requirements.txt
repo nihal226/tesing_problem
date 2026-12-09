@@ -1,0 +1,145 @@
+
+# ==============================
+# Backend and API
+# ==============================
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+python-dotenv
+requests
+httpx
+aiohttp
+websockets
+
+# ==============================
+# Generative AI and LLMs
+# ==============================
+openai
+google-genai
+anthropic
+groq
+ollama
+tiktoken
+
+# ==============================
+# LangChain and RAG
+# ==============================
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-google-genai
+langchain-groq
+langchain-text-splitters
+langgraph
+
+# ==============================
+# Vector Databases
+# ==============================
+chromadb
+faiss-cpu
+qdrant-client
+pinecone
+
+# ==============================
+# Embeddings and NLP
+# ==============================
+sentence-transformers
+transformers
+huggingface-hub
+nltk
+rapidfuzz
+
+# ==============================
+# Data Processing
+# ==============================
+numpy
+pandas
+scipy
+
+# ==============================
+# Machine Learning
+# ==============================
+scikit-learn
+joblib
+
+# ==============================
+# Database
+# ==============================
+sqlalchemy
+aiosqlite
+psycopg[binary]
+pymongo
+supabase
+redis
+alembic
+
+# ==============================
+# PDF and Document Processing
+# ==============================
+pypdf
+pymupdf
+pdfplumber
+python-docx
+python-pptx
+openpyxl
+xlsxwriter
+reportlab
+
+# ==============================
+# Image Processing
+# ==============================
+pillow
+opencv-python
+pytesseract
+
+# ==============================
+# Web Scraping
+# ==============================
+beautifulsoup4
+lxml
+
+# ==============================
+# Authentication and Security
+# ==============================
+PyJWT
+bcrypt
+pwdlib[argon2]
+cryptography
+email-validator
+
+# ==============================
+# Data Visualization
+# ==============================
+matplotlib
+seaborn
+plotly
+
+# ==============================
+# Rapid Python Frontend
+# ==============================
+streamlit
+gradio
+
+# ==============================
+# Utilities
+# ==============================
+tqdm
+rich
+loguru
+tenacity
+pyyaml
+orjson
+python-dateutil
+faker
+
+# ==============================
+# Testing and Code Quality
+# ==============================
+pytest
+pytest-asyncio
+pytest-cov
+ruff
+black
